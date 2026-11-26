@@ -1,3 +1,4 @@
+using System.Collections.Generic;
 using UnityEngine;
 
 public class BattleLog : MonoBehaviour
@@ -8,20 +9,22 @@ public class BattleLog : MonoBehaviour
     [ContextMenu("전투 기록")]
     void ShowBattleLog()
     {
-
-        int totaldamage = 21950;
-        int criticalLine = 0;
-
-        
+        int total = 0;
+        List<int> criticals = new List<int>();
         foreach (int damage in damages)
         {
+            total += damage;
+            if (damage >= criticalLine)
+            {
 
-            totaldamage += damage;
-            if (damage >= criticalLine);
-            
+                criticals.Add(damage);
+            }
         }
-        Debug.Log("총 데미지" + totaldamage);
-
-   
+        Debug.Log("총 데미지 " + total);
+        Debug.Log("치명타 " + criticals.Count + " 회");
+        foreach (int critical in criticals)
+        {
+            Debug.Log("치명타 " + critical);
+        }
     }
-    }
+}

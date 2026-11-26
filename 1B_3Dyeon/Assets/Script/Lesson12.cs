@@ -100,4 +100,47 @@ public class Lesson12 : MonoBehaviour
         Debug.Log(GetAverage(new int[0]));
     }
 
+    [ContextMenu("흩어진 값")]
+    void SeparateVariables()
+    {
+        string[] names = { "슬라임", "고블린" };
+        int[] hps = { 30, 50 };
+        int[] attacks = { 5, 8 };
+
+        hps[1] -= 20;
+        Debug.Log(names[1] + " " + hps[1] + " " + attacks[1]);
+    }
+
+    [ContextMenu("객체")]
+    void MakeObjects()
+    {
+        Monster slime = new Monster();
+        slime.name = "슬라임";
+        slime.hp = 30;
+        slime.attack = 5;
+        Monster goblin = new Monster();
+        goblin.name = "고블린";
+        goblin.hp = 50;
+
+        slime.hp -= 10;
+        Debug.Log(slime.name + " " + slime.hp);
+        Debug.Log(goblin.name + " " + goblin.hp + " " + goblin.attack);
+    }
+
+    [ContextMenu("메서드")]
+    void UseMethods()
+    {
+        Monster slime = new Monster();
+        slime.name = "슬라임";
+        slime.hp = 30;
+        Monster goblin = new Monster();
+        goblin.hp = 50;
+
+        slime.TakeDamage(45);
+        goblin.TakeDamage(45);
+        Debug.Log(slime.hp + " " + slime.IsDead());
+        Debug.Log(goblin.hp + " " + goblin.IsDead());
+    }
+
+
 }
