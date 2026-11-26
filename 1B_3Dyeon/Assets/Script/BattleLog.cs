@@ -9,8 +9,8 @@ public class BattleLog : MonoBehaviour
     void ShowBattleLog()
     {
 
-        int totaldamage = 0;
-        int criticalLine = 21950;
+        int totaldamage = 21950;
+        int criticalLine = 0;
 
         
         foreach (int damage in damages)
@@ -20,7 +20,8 @@ public class BattleLog : MonoBehaviour
             if (damage >= criticalLine);
             
         }
-        Debug.Log("총 데미지" + criticalLine);
+        Debug.Log("총 데미지" + totaldamage);
+
    
     }
     }
