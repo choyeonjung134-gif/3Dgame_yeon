@@ -137,6 +137,10 @@ GameObject:
   - component: {fileID: 817779799}
   - component: {fileID: 817779798}
   - component: {fileID: 817779797}
+  - component: {fileID: 817779803}
+  - component: {fileID: 817779802}
+  - component: {fileID: 817779801}
+  - component: {fileID: 817779804}
   m_Layer: 0
   m_Name: Tester
   m_TagString: Untagged
@@ -292,6 +296,58 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ca7c5757a48ae7a4eba5cc2fdcaa3853, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Lesson11
+--- !u!114 &817779801
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 817779790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbd9ec94780a64f41af6a025714ad370, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FunctionPractice
+--- !u!114 &817779802
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 817779790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67ef9d98234edbb43a1e2fcde26990e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lesson12
+  gold: 100
+--- !u!114 &817779803
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 817779790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ae51f0134199d3c4d810715e43754c3d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Monster
+  name: 
+  hp: 0
+  attack: 0
+--- !u!114 &817779804
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 817779790}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b3ab10455aa90442978f558147463ed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Lesson13
 --- !u!1 &1241348966
 GameObject:
   m_ObjectHideFlags: 0

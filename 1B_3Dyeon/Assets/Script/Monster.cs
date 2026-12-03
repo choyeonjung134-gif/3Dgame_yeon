@@ -34,12 +34,7 @@ public class Monster : MonoBehaviour
         return hp <= 0;
     }
 
-    public Monster(string name, int hp, int attack)
-    {
-        this.name = name;
-        this.hp = hp;
-        this.attack = attack;
-    }
+   
 
 }
 
